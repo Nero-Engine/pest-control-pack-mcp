@@ -1,0 +1,12 @@
+{
+  "name": "pest-control-pack",
+  "version": "1.0.0",
+  "description": "Pest ID, treatment plans, quotes, UK law checks and business contracts for UK pest controllers",
+  "mcpServers": {
+    "pest-control-pack": {
+      "httpUrl": "https://pest-control-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

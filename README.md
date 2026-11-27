@@ -1,5 +1,7 @@
 # Pest Control Pack
 
+[![Pest Control Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/pest-control-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/pest-control-pack)
+
 Free tools a UK pest controller's AI assistant uses on the job: which pest it is from the signs, visit by visit treatment plans with customer prep and re-entry times, quotes with visit charges and out of hours rates, UK law checks on rodenticides, glue traps, spring traps and bird control, and yearly business contract quotes.
 
 **Endpoint:** `https://pest-control-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -34,6 +36,8 @@ The server also serves ready playbooks over the MCP Skills extension (`skills/li
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http pest-control-pack https://pest-control-pack.nerolabs.workers.dev/mcp`
+- **Cline:** add `"pest-control-pack": { "type": "streamableHttp", "url": "https://pest-control-pack.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
+- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/pest-control-pack-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
 ```json
