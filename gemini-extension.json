@@ -1,7 +1,7 @@
 {
   "name": "pest-control-pack",
-  "version": "1.0.0",
-  "description": "Pest ID, treatment plans, quotes, UK law checks and business contracts for UK pest controllers",
+  "version": "1.1.1",
+  "description": "Live food hygiene ratings and bat records by postcode, plus UK pest control plans, quotes and law",
   "mcpServers": {
     "pest-control-pack": {
       "httpUrl": "https://pest-control-pack.nerolabs.workers.dev/mcp",
