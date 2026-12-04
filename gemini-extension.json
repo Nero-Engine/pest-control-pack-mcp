@@ -1,7 +1,7 @@
 {
   "name": "pest-control-pack",
-  "version": "1.1.1",
-  "description": "Live food hygiene ratings and bat records by postcode, plus UK pest control plans, quotes and law",
+  "version": "1.2.0",
+  "description": "Live food hygiene ratings and bat records, a pest control compliance calendar, plans and quotes",
   "mcpServers": {
     "pest-control-pack": {
       "httpUrl": "https://pest-control-pack.nerolabs.workers.dev/mcp",
